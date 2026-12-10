@@ -1,2 +1,2 @@
-# Task 2 Starter Repo
-Contains Everything you need to get started on task 2 of Forage's Wells Fargo software engineering program
+# Task Starter Repo
+Contains Everything to get started on tasks of Forage's Wells Fargo software engineering program
